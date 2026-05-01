@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "domain": "car",
+        "symptoms": "Engine cranks but won't start, clicking noise, dashboard battery light on",
+        "fault": "Dead or weak battery",
+        "cause": "Battery drained from leaving lights on or old age (typically 3-5 years). The battery can no longer provide sufficient voltage (below 12.4V) to engage the starter motor properly.",
+        "confidence": 94,
+        "solution_snippet": "Jump start or replace battery",
+        "detailed_solution": "1. Test battery voltage with multimeter (should be 12.6V+). 2. Jump start using cables or portable jump starter. 3. If battery is older than 3 years, replace with OEM-spec battery. 4. Check alternator output to ensure it charges properly."
+    },
+    {
+        "id": 2,
+        "domain": "car",
+        "symptoms": "Check engine light flashing, misfiring, loss of power, rough idle",
+        "fault": "Spark plug failure / ignition coil",
+        "cause": "Worn spark plugs (gap too wide) or faulty ignition coil pack causing incomplete combustion in one or more cylinders.",
+        "confidence": 87,
+        "solution_snippet": "Replace spark plugs & coils",
+        "detailed_solution": "1. Read OBD-II codes (P0300-P0312 indicate misfire). 2. Inspect spark plugs for wear/carbon buildup. 3. Replace all plugs as a set (iridium recommended). 4. Test ignition coils with multimeter. 5. Replace faulty coil packs."
+    },
+    {
+        "id": 3,
+        "domain": "car",
+        "symptoms": "Brake pedal soft, squealing noise when braking, longer stopping distance",
+        "fault": "Worn brake pads / low brake fluid",
+        "cause": "Brake pads worn below 3mm thickness, causing metal-on-metal contact. Low brake fluid may indicate a leak or severely worn pads.",
+        "confidence": 91,
+        "solution_snippet": "Replace pads & check fluid",
+        "detailed_solution": "1. Visually inspect brake pads through wheel spokes. 2. Replace pads if below 3mm. 3. Check brake fluid reservoir level. 4. Inspect rotors for scoring/warping. 5. Bleed brake lines if pedal feels spongy."
+    },
+    {
+        "id": 4,
+        "domain": "machine",
+        "symptoms": "Machine overheating, unusual vibration, reduced speed, grinding noise",
+        "fault": "Worn bearings / misalignment",
+        "cause": "Insufficient lubrication causing bearing degradation, or shaft misalignment from improper installation or foundation settling.",
+        "confidence": 89,
+        "solution_snippet": "Lubricate & realign",
+        "detailed_solution": "1. Shut down machine immediately. 2. Check lubrication levels and quality. 3. Use laser alignment tool to check shaft alignment. 4. Replace worn bearings. 5. Re-tension belts and verify coupling alignment."
+    },
+    {
+        "id": 5,
+        "domain": "appliance",
+        "symptoms": "Refrigerator not cooling, compressor running continuously, ice buildup on evaporator",
+        "fault": "Faulty thermostat / low refrigerant",
+        "cause": "Thermostat sensor malfunction causing incorrect temperature readings, or refrigerant leak reducing cooling capacity.",
+        "confidence": 82,
+        "solution_snippet": "Check refrigerant level & thermostat",
+        "detailed_solution": "1. Check thermostat setting (should be 37°F/3°C). 2. Clean condenser coils. 3. Test thermostat continuity with multimeter. 4. If compressor runs but no cooling, suspect refrigerant leak. 5. Call certified technician for refrigerant recharge."
+    },
+    {
+        "id": 6,
+        "domain": "car",
+        "symptoms": "Steering wheel vibration at high speed, pulling to one side, uneven tire wear",
+        "fault": "Unbalanced or damaged tires",
+        "cause": "Uneven tire wear from misalignment, bent rim from pothole impact, or lost wheel weight causing imbalance.",
+        "confidence": 95,
+        "solution_snippet": "Wheel alignment & balancing",
+        "detailed_solution": "1. Inspect all tires for uneven wear patterns. 2. Check tire pressure (match door placard specs). 3. Get 4-wheel alignment at shop. 4. Balance all wheels. 5. Inspect rims for bends or cracks."
+    },
+    {
+        "id": 7,
+        "domain": "car",
+        "symptoms": "White smoke from exhaust, coolant level dropping, engine overheating",
+        "fault": "Blown head gasket",
+        "cause": "Head gasket failure allowing coolant to enter combustion chamber. Often caused by overheating or age.",
+        "confidence": 88,
+        "solution_snippet": "Replace head gasket",
+        "detailed_solution": "1. Check for white sweet-smelling exhaust smoke. 2. Test for combustion gases in coolant (block test). 3. Check oil for milky appearance. 4. Head gasket replacement required (major repair). 5. Machine head surface if warped."
+    },
+    {
+        "id": 8,
+        "domain": "machine",
+        "symptoms": "Electrical motor not starting, humming noise, tripping breaker",
+        "fault": "Capacitor failure / winding damage",
+        "cause": "Start or run capacitor has failed, or motor windings have shorted due to overheating or insulation breakdown.",
+        "confidence": 85,
+        "solution_snippet": "Test & replace capacitor or motor",
+        "detailed_solution": "1. Check power supply voltage. 2. Test capacitor with multimeter (capacitance mode). 3. Check winding resistance (should match nameplate). 4. Inspect for burnt smell or discoloration. 5. Replace capacitor or rewind motor."
+    },
+    {
+        "id": 9,
+        "domain": "appliance",
+        "symptoms": "Washing machine not draining, clothes still wet after cycle, error code displayed",
+        "fault": "Clogged drain pump / filter",
+        "cause": "Debris (coins, lint, small items) blocking the drain pump filter, preventing water from draining properly.",
+        "confidence": 90,
+        "solution_snippet": "Clean drain pump filter",
+        "detailed_solution": "1. Locate drain pump filter (usually front-bottom panel). 2. Place towel and shallow container underneath. 3. Slowly open filter cap. 4. Remove debris and clean filter. 5. Check drain hose for kinks."
+    },
+    {
+        "id": 10,
+        "domain": "car",
+        "symptoms": "AC not cooling, warm air from vents, compressor clicking on and off",
+        "fault": "Low refrigerant / AC compressor issue",
+        "cause": "Refrigerant leak from worn O-rings or damaged condenser. Compressor clutch may be failing.",
+        "confidence": 86,
+        "solution_snippet": "Recharge AC & check for leaks",
+        "detailed_solution": "1. Check AC pressures with gauge set. 2. Look for oily residue at AC fittings (leak indicator). 3. Recharge with correct refrigerant type. 4. If compressor clutch doesn't engage, check relay and fuse. 5. UV dye test for hidden leaks."
+    }
+]
